@@ -1,2 +1,2 @@
-*Wiki*
+***Wiki***
 * [Home](https://github.com/Basha-90/Deep-Learning/wiki)
