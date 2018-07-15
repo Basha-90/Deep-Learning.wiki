@@ -15,6 +15,7 @@ it is used when data not of same scale
 ![Geometric Mean](https://cdn.britannica.com/81/74781-004-083350EE.jpg) 
 
 ## Harmonic Mean
+![Harmonic Mean](http://mathworld.wolfram.com/images/equations/HarmonicMean/NumberedEquation1.gif)
 
 ## Standard Deviation vs Root Mean Square Error(RMSE)
 in the case of SD the subtracted value is mean of the data while in the case of RMSE the subtracted value is predicted one
