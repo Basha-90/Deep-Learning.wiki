@@ -1,0 +1,17 @@
+## Arithmetic Mean
+![Arithmetic Mean](https://cdn.britannica.com/42/15242-004-6D9A7A12.jpg)
+
+## Weighted Arithmetic Mean 
+![Weighted Arithmetic Mean](https://cdn.britannica.com/41/15241-004-DA8AF7A8.jpg)
+
+## Quadratic Mean or Root Mean Square (RMS)
+gives a greater weight to larger items in the data set
+![Quadratic Mean](https://cdn.britannica.com/40/15240-004-C96EA533.jpg)
+
+## Geometric Mean
+![Geometric Mean](https://cdn.britannica.com/81/74781-004-083350EE.jpg) 
+
+## Harmonic Mean
+
+## Standard Deviation vs Root Mean Square Error(RMSE)
+in the case of SD the subtracted value is mean of the data while in the case of RMSE the subtracted value is predicted one
