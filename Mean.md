@@ -30,5 +30,6 @@ In computer science, specifically information retrieval and machine learning, th
 
 
 ## Standard Deviation vs Root Mean Square Error(RMSE)
-in the case of SD the subtracted value is mean of the data while in the case of RMSE the subtracted value is predicted one
-[resources](https://github.com/Basha-90/Deep-Learning/blob/master/Mean%20and%20their%20types%20-%20properties/St_dev%20vs%20MSRE.pdf)
+in the case of SD the subtracted value is mean of the data while in the case of RMSE the subtracted value is predicted one.
+
+[resources]( Deep-Learning/Misc/SD_vs_MSRE.pdf )
